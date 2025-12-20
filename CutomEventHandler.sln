@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomEventHandler", "Cutom
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ObserverPatternPractice", "ObserverPatternPractice\ObserverPatternPractice.csproj", "{2CE6BCC1-03AA-4D7E-BC03-A51A9342B885}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ObservablePratice", "ObservablePratice\ObservablePratice.csproj", "{170B89A0-98A8-4362-8A0B-62D2FB492629}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{2CE6BCC1-03AA-4D7E-BC03-A51A9342B885}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2CE6BCC1-03AA-4D7E-BC03-A51A9342B885}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2CE6BCC1-03AA-4D7E-BC03-A51A9342B885}.Release|Any CPU.Build.0 = Release|Any CPU
+		{170B89A0-98A8-4362-8A0B-62D2FB492629}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{170B89A0-98A8-4362-8A0B-62D2FB492629}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{170B89A0-98A8-4362-8A0B-62D2FB492629}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{170B89A0-98A8-4362-8A0B-62D2FB492629}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

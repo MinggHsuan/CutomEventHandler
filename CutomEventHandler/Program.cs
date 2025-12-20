@@ -24,6 +24,7 @@ namespace CutomEventHandler
             MessageHandlers.ExpandSearchHandler += Expand;
             SayHello sayHello = new SayHello();
             sayHello.SayHi("Leo");
+
         }
         private static void Found(string e)
         {
