@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace ObservablePratice
 {
-    public partial class Form1 : Form
+    internal partial class Form1 : Form
     {
         Subject<Coordinate> subject = new Subject<Coordinate>();
 
-        public Form1()
+        internal Form1()
         {
             InitializeComponent();
             Subscription<Coordinate> subscription1 = subject.Subscribe(

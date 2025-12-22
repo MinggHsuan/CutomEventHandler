@@ -4,10 +4,10 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{170B89A0-98A8-4362-8A0B-62D2FB492629}</ProjectGuid>
+    <ProjectGuid>{B5F09604-2C32-4842-8ADF-3CED25980DFD}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>ObservablePratice</RootNamespace>
-    <AssemblyName>ObservablePratice</AssemblyName>
+    <RootNamespace>ReactiveXPratice</RootNamespace>
+    <AssemblyName>ReactiveXPratice</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -53,10 +53,10 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
-    <Compile Include="Subject.cs" />
     <Compile Include="Observer.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Subject.cs" />
     <Compile Include="Subscription.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
